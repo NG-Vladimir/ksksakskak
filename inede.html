@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ Для Таюши ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff9ecb,#ffe4ef);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    width:90%;
+    max-width:500px;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff3b7d;
+}
+
+input{
+    width:120px;
+    padding:10px;
+    font-size:22px;
+    text-align:center;
+    border-radius:10px;
+    border:2px solid #ff8ab4;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    font-size:18px;
+    background:#ff4f8d;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff2f76;
+}
+
+#result{
+    margin-top:30px;
+    font-size:22px;
+    color:#0b8d3f;
+    font-weight:bold;
+}
+
+.error{
+    color:red;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>❤️ Моя любимая Таюша ❤️</h1>
+
+<p style="font-size:20px;">
+Я тебя очень люблю! 💖
+</p>
+
+<p>
+У меня для тебя есть первое задание.
+</p>
+
+<p>
+Введи число, которое ты найдёшь в письме на журнальном столике.
+</p>
+
+<input id="code" type="number" placeholder="?">
+
+<br>
+
+<button onclick="checkCode()">Продолжить</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function checkCode(){
+
+let code=document.getElementById("code").value;
+let result=document.getElementById("result");
+
+if(code=="13"){
+result.innerHTML=
+"🎉 Правильно!<br><br>Теперь загляни на полочку с нашими фотографиями. 📸<br><br>🎅 Там Дед Мороз оставил для тебя подарок ❤️";
+result.className="";
+}
+else{
+result.innerHTML="❌ Пока неверно. Попробуй ещё раз 😊";
+result.className="error";
+}
+
+}
+
+</script>
+
+</body>
+</html>
